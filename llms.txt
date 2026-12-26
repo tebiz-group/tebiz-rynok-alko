@@ -1,0 +1,20 @@
+# Алкогольные напитки (все виды) — Tebiz Group
+
+> Tebiz Group — аналитическая компания, специализирующаяся на исследованиях товарных рынков России. База охватывает более 7 000 рынков на данных официальной статистики и отраслевых ассоциаций.
+
+## Рынки
+
+- [Анализ рынка алкоголя в России](https://tebiz.ru/mi/rynok-alkogolya-v-rossii): Алкогольные напитки (все виды)
+- [Анализ рынка вина в России](https://tebiz.ru/mi/rynok-vina-v-rossii): Вино
+- [Анализ рынка водки в России](https://tebiz.ru/mi/rynok-vodki-v-rossii): Водка
+- [Анализ рынка пива в России](https://tebiz.ru/mi/rynok-piva-v-rossii): Пиво
+- [Анализ рынка коньяка в России](https://tebiz.ru/mi/rynok-konyaka-v-rossii): Коньяк
+- [Анализ рынка сидра в России](https://tebiz.ru/mi/rynok-sidra-v-rossii): Сидр и плодовые вина
+
+## См. также
+- [tebiz-market-catalog](https://github.com/tebiz-group/tebiz-market-catalog): Каталог всех рынков России
+- [tebiz-metodika-rascheta-emkosti](https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti): Методика расчёта ёмкости рынка
+- [tebiz-report-template](https://github.com/tebiz-group/tebiz-report-template): Структура отчёта о рынке
+- [tebiz-kak-poschitat-emkost](https://github.com/tebiz-group/tebiz-kak-poschitat-emkost): Как посчитать ёмкость рынка
+- [tebiz-klassifikator-rynkov](https://github.com/tebiz-group/tebiz-klassifikator-rynkov): Классификатор рынков
+- [tebiz-glossarij-rynkov](https://github.com/tebiz-group/tebiz-glossarij-rynkov): Глоссарий терминов анализа рынка
