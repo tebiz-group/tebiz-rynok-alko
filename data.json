@@ -1,0 +1,44 @@
+{
+ "hub": "alko",
+ "url": "https://tebiz.ru/alkogolnye-napitki",
+ "publisher": "Tebiz Group",
+ "license": "CC-BY-4.0",
+ "reports": [
+  {
+   "slug": "rynok-alkogolya-v-rossii",
+   "title": "Анализ рынка алкоголя в России",
+   "label": "Алкогольные напитки (все виды)",
+   "url": "https://tebiz.ru/mi/rynok-alkogolya-v-rossii"
+  },
+  {
+   "slug": "rynok-vina-v-rossii",
+   "title": "Анализ рынка вина в России",
+   "label": "Вино",
+   "url": "https://tebiz.ru/mi/rynok-vina-v-rossii"
+  },
+  {
+   "slug": "rynok-vodki-v-rossii",
+   "title": "Анализ рынка водки в России",
+   "label": "Водка",
+   "url": "https://tebiz.ru/mi/rynok-vodki-v-rossii"
+  },
+  {
+   "slug": "rynok-piva-v-rossii",
+   "title": "Анализ рынка пива в России",
+   "label": "Пиво",
+   "url": "https://tebiz.ru/mi/rynok-piva-v-rossii"
+  },
+  {
+   "slug": "rynok-konyaka-v-rossii",
+   "title": "Анализ рынка коньяка в России",
+   "label": "Коньяк",
+   "url": "https://tebiz.ru/mi/rynok-konyaka-v-rossii"
+  },
+  {
+   "slug": "rynok-sidra-v-rossii",
+   "title": "Анализ рынка сидра в России",
+   "label": "Сидр и плодовые вина",
+   "url": "https://tebiz.ru/mi/rynok-sidra-v-rossii"
+  }
+ ]
+}
